@@ -1,0 +1,1 @@
+Clinicians aim to extubate as early as possible in order to minimize the risks of mechanical ventilation. Risks of prolonged intubation include bronchopulmonary dysplasia, sepsis, neurological injury, lung disease, and inadequate respiratory drive. 
